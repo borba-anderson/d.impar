@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D.IMPAR | GOVERNANCE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f4f7f6; color: #111827; }
+        .table-container { border: 1px solid #e5e7eb; background: white; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+        .sticky-col { position: sticky; left: 0; background: white; z-index: 20; border-right: 2px solid #e5e7eb; font-weight: 800; text-transform: uppercase; font-size: 10px; }
+        th { background: #111827; color: white; font-size: 10px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.1em; padding: 12px 10px; position: sticky; top: 0; z-index: 30; }
+        td { padding: 10px; border-bottom: 1px solid #f3f4f6; font-size: 11px; white-space: nowrap; }
+        .ruptura { background: #fef2f2 !important; color: #dc2626; font-weight: 900; }
+        .curva-a { border-left: 4px solid #2563eb; }
+        .curva-c { opacity: 0.7; font-style: italic; }
+        .sale-val { color: #6b7280; text-align: center; font-weight: 600; }
+        .sale-high { background: #f9fafb; font-weight: 900; color: #000; text-align: center; border-radius: 2px; }
+        .metric-value { font-size: 2.25rem; font-weight: 900; line-height: 1; }
+    </style>
+</head>
+<body class="p-4 lg:p-8">
+
+    <div class="max-w-full mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-end border-b-8 border-black pb-6 mb-8">
+            <div>
+                <h1 class="text-4xl font-900 tracking-tighter uppercase font-black italic">Inventory <span class="text-blue-700">Governance</span> Audit</h1>
+                <p class="text-sm text-gray-500 font-bold uppercase tracking-[0.4em] mt-1">Unidade: D.IMPAR | Data: 05 Jan 2026</p>
+            </div>
+            <div class="text-right">
+                <span class="text-[10px] font-black text-gray-400 uppercase tracking-widest">Patrimônio em Estoque</span>
+                <div class="text-4xl font-black">R$ 3.842,50</div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
+            <div class="bg-white p-6 border-t-4 border-black shadow-sm">
+                <span class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Saldo Auditado</span>
+                <div class="metric-value mt-2">127</div>
+                <div class="text-[10px] text-emerald-600 font-black mt-2 uppercase tracking-tighter italic">Acuracidade: 100.0%</div>
+            </div>
+            <div class="bg-white p-6 border-t-4 border-blue-700 shadow-sm">
+                <span class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Escoamento (Saídas)</span>
+                <div class="metric-value mt-2 text-blue-700">221</div>
+                <div class="text-[10px] text-gray-400 font-bold mt-2 uppercase tracking-tighter italic">Giro: 1.74x / Ano</div>
+            </div>
+            <div class="bg-white p-6 border-t-4 border-red-600 shadow-sm">
+                <span class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">SKUs em Ruptura</span>
+                <div class="metric-value mt-2 text-red-600">06</div>
+                <div class="text-[10px] text-red-400 font-black mt-2 uppercase tracking-tighter italic">Ação: Compra Urgente</div>
+            </div>
+            <div class="bg-white p-6 border-t-4 border-gray-400 shadow-sm">
+                <span class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Sugestão Reposição</span>
+                <div class="metric-value mt-2">6.14</div>
+                <div class="text-[10px] text-gray-400 font-bold mt-2 uppercase tracking-tighter italic">Volume Estimado</div>
+            </div>
+        </div>
+
+        <div class="table-container overflow-hidden">
+            <div class="overflow-x-auto max-h-[850px]">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr>
+                            <th class="sticky-col">Descrição Estrutural do SKU</th>
+                            <th class="text-center">Ref.</th>
+                            <th class="text-center bg-gray-800">Saldo</th>
+                            <th class="text-center">Preço</th>
+                            <th class="text-center text-blue-400">Sug.</th>
+                            <th>J</th><th>F</th><th>M</th><th>A</th><th>M</th><th>J</th><th>J</th><th>A</th><th>S</th><th>O</th><th>N</th><th>D</th>
+                            <th class="text-center bg-gray-100 border-l border-gray-300 text-black">Acum.</th>
+                            <th class="text-center">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody class="font-bold">
+                        <tr class="curva-a"><td class="sticky-col">PE PALITO M 17X4,5X2,5CM MEL</td><td class="text-center text-gray-400">1202</td><td class="text-center bg-gray-50 border-x font-black text-blue-700">2</td><td class="text-center">18,48</td><td class="text-center text-blue-600">2.97</td><td></td><td></td><td class="sale-val">4</td><td></td><td class="sale-val">5</td><td></td><td class="sale-val">5</td><td></td><td class="sale-high">14</td><td class="sale-val">5</td><td></td><td></td><td class="text-center font-black bg-gray-100 border-l">33</td><td class="text-center"><span class="text-[9px] bg-blue-100 text-blue-800 px-2 py-1">CURVA A</span></td></tr>
+                        
+                        <tr class="curva-a"><td class="sticky-col">GANCHO ZEFON P 3,5X6CM NATURAL</td><td class="text-center text-gray-400">0501</td><td class="text-center bg-gray-50 border-x font-black text-blue-700">3</td><td class="text-center">32,11</td><td class="text-center text-gray-300">0.00</td><td class="sale-val">3</td><td class="sale-high">7</td><td></td><td class="sale-val">4</td><td class="sale-val">2</td><td></td><td class="sale-val">1</td><td class="sale-val">3</td><td></td><td class="sale-val">3</td><td></td><td></td><td class="text-center font-black bg-gray-100 border-l">23</td><td class="text-center"><span class="text-[9px] bg-blue-100 text-blue-800 px-2 py-1">CURVA A</span></td></tr>
+
+                        <tr class="ruptura"><td class="sticky-col">PE PALITO P 10X4,5X2,5CM MEL</td><td class="text-center text-red-400">1201</td><td class="text-center border-x font-black">0</td><td class="text-center">16,61</td><td class="text-center">2.86</td><td></td><td></td><td></td><td></td><td class="sale-val">3</td><td></td><td></td><td></td><td class="sale-val">8</td><td class="sale-val">5</td><td class="sale-val">1</td><td class="sale-val">2</td><td class="text-center font-black bg-red-100 border-l">19</td><td class="text-center font-black">RUPTURA</td></tr>
+
+                        <tr><td class="sticky-col">PE PALITO GG 60X4,5X2,5CM MEL</td><td class="text-center text-gray-400">1204</td><td class="text-center border-x font-black">4</td><td class="text-center">36,20</td><td class="text-center text-gray-300">0.00</td><td></td><td></td><td></td><td></td><td class="sale-high">17</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="text-center font-black bg-gray-100 border-l">17</td><td class="text-center font-bold text-[10px]">CURVA B</td></tr>
+
+                        <tr><td class="sticky-col">PE PALITO G 34X4,5X2,5CM NATURAL</td><td class="text-center text-gray-400">1203</td><td class="text-center border-x font-black text-lg text-emerald-600">10</td><td class="text-center">24,96</td><td class="text-center text-blue-600">1.26</td><td></td><td></td><td class="sale-val">3</td><td></td><td class="sale-val">1</td><td></td><td class="sale-val">2</td><td></td><td></td><td class="sale-val">1</td><td></td><td class="sale-high">8</td><td class="text-center font-black bg-gray-100 border-l">15</td><td class="text-center font-bold text-[10px]">CURVA B</td></tr>
+
+                        <tr><td class="sticky-col">GANCHO ZEFON M 5,5X6CM NATURAL</td><td class="text-center text-gray-400">0502</td><td class="text-center border-x font-black">2</td><td class="text-center">32,60</td><td class="text-center text-blue-600">0.10</td><td class="sale-val">3</td><td></td><td></td><td></td><td></td><td></td><td class="sale-val">2</td><td></td><td class="sale-val">4</td><td class="sale-val">5</td><td></td><td></td><td class="text-center font-black bg-gray-100 border-l">14</td><td class="text-center font-bold text-[10px]">CURVA B</td></tr>
+
+                        <tr><td class="sticky-col">GANCHO TAORE M 7X2,5CM MEL</td><td class="text-center text-gray-400">0802</td><td class="text-center border-x font-black">4</td><td class="text-center">21,40</td><td class="text-center text-gray-300">0.00</td><td></td><td></td><td class="sale-val">4</td><td></td><td class="sale-val">4</td><td></td><td class="sale-val">2</td><td></td><td></td><td class="sale-val">2</td><td></td><td></td><td class="text-center font-black bg-gray-100 border-l">12</td><td class="text-center font-bold text-[10px]">CURVA B</td></tr>
+
+                        <tr><td class="sticky-col">PE PALITO G 34X4,5X2,5CM MEL</td><td class="text-center text-gray-400">1203</td><td class="text-center border-x font-black">8</td><td class="text-center">24,96</td><td class="text-center text-gray-300">0.00</td><td></td><td></td><td></td><td></td><td class="sale-val">6</td><td></td><td class="sale-val">6</td><td></td><td></td><td></td><td></td><td></td><td class="text-center font-black bg-gray-100 border-l">12</td><td class="text-center font-bold text-[10px]">CURVA B</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col">PE PALITO G 34X4,5X2,5CM TABACO</td><td class="text-center text-gray-300">1203</td><td class="text-center border-x">7</td><td class="text-center">26,21</td><td class="text-center">0.00</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="sale-high">8</td><td></td><td></td><td class="sale-val">1</td><td class="text-center bg-gray-100 border-l">9</td><td class="text-center text-[9px]">CURVA C</td></tr>
+                        
+                        <tr class="curva-c"><td class="sticky-col">PE PALITO M 17X4,5X2,5CM TABACO</td><td class="text-center text-gray-300">1202</td><td class="text-center border-x">4</td><td class="text-center">18,48</td><td class="text-center">0.00</td><td></td><td></td><td class="sale-val">4</td><td></td><td></td><td></td><td></td><td class="sale-val">4</td><td></td><td></td><td></td><td></td><td class="text-center bg-gray-100 border-l">8</td><td class="text-center text-[9px]">CURVA C</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col">GANCHO AZILI G 18,5X12,5X3CM TABACO</td><td class="text-center text-gray-300">0302</td><td class="text-center border-x">5</td><td class="text-center">50,95</td><td class="text-center">0.00</td><td></td><td class="sale-val">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="sale-val">3</td><td></td><td class="text-center bg-gray-100 border-l">7</td><td class="text-center text-[9px]">CURVA C</td></tr>
+
+                        <tr class="ruptura"><td class="sticky-col">PE PALITO P 10X4,5X2,5CM NATURAL</td><td class="text-center text-red-400">1201</td><td class="text-center border-x">0</td><td class="text-center">15,82</td><td class="text-center">0.90</td><td></td><td></td><td></td><td></td><td class="sale-val">1</td><td></td><td></td><td></td><td></td><td></td><td class="sale-val">5</td><td></td><td class="text-center bg-red-100 border-l">6</td><td class="text-center text-[9px]">RUPTURA</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col">GANCHO ZEFON M 5,5X6CM MEL</td><td class="text-center text-gray-300">0502</td><td class="text-center border-x font-black text-black">2</td><td class="text-center">32,60</td><td class="text-center">0.00</td><td></td><td></td><td></td><td></td><td></td><td></td><td class="sale-val">2</td><td class="sale-val">2</td><td></td><td></td><td></td><td class="sale-val">2</td><td class="text-center bg-gray-100 border-l">6</td><td class="text-center text-[9px]">CURVA C</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col text-gray-400">GANCHO LAOR M 7X5X2,5CM NATURAL</td><td class="text-center text-gray-300">0602</td><td class="text-center border-x font-black text-black">7</td><td class="text-center">18,71</td><td class="text-center">0.00</td><td></td><td></td><td></td><td class="sale-val">6</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="text-center bg-gray-100 border-l">6</td><td class="text-center text-[9px]">CURVA C</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col text-gray-400">GANCHO ZIAN M 5,5X5,5CM TABACO</td><td class="text-center text-gray-300">0702</td><td class="text-center border-x font-black text-black">6</td><td class="text-center">28,40</td><td class="text-center">0.00</td><td></td><td></td><td class="sale-val">1</td><td></td><td class="sale-val">3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="text-center bg-gray-100 border-l">4</td><td class="text-center text-[9px]">CURVA C</td></tr>
+
+                        <tr class="ruptura"><td class="sticky-col">GANCHO TAORE P 5X2CM MEL</td><td class="text-center text-red-400">0801</td><td class="text-center border-x">0</td><td class="text-center">14,20</td><td class="text-center">0.00</td><td></td><td></td><td></td><td class="sale-val">3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="sale-val">1</td><td class="text-center bg-red-100 border-l font-black">4</td><td class="text-center text-[9px]">RUPTURA</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col text-gray-400">GANCHO HUZEY M 9X3,8CM MEL</td><td class="text-center text-gray-300">0901</td><td class="text-center border-x font-black text-black">7</td><td class="text-center">54,68</td><td class="text-center">0.00</td><td class="sale-val">3</td><td></td><td></td><td></td><td></td><td class="sale-val">1</td><td></td><td></td><td></td><td></td><td></td><td></td><td class="text-center bg-gray-100 border-l">4</td><td class="text-center text-[9px]">CURVA C</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col text-gray-400">PE ORIUS RETO P 6X6CM TABACO</td><td class="text-center text-gray-300">1001</td><td class="text-center border-x font-black text-black">6</td><td class="text-center">28,10</td><td class="text-center">0.00</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="sale-val">4</td><td></td><td></td><td class="text-center bg-gray-100 border-l">4</td><td class="text-center text-[9px]">CURVA C</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col text-gray-400">PE ORIUS RETO G 10X7,5CM TABACO</td><td class="text-center text-gray-300">1002</td><td class="text-center border-x font-black text-black">4</td><td class="text-center">32,61</td><td class="text-center">0.00</td><td></td><td></td><td class="sale-val">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="text-center bg-gray-100 border-l">4</td><td class="text-center text-[9px]">CURVA C</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col text-gray-400 italic">GANCHO AZILI M 13X7X2CM TABACO</td><td class="text-center text-gray-300">0301</td><td class="text-center border-x">5</td><td class="text-center">34,82</td><td class="text-center">0.00</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="sale-val">3</td><td></td><td class="text-center bg-gray-100 border-l">3</td><td class="text-center text-[9px]">CURVA C</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col text-gray-400 italic">GANCHO ZEFON G 7,5X6CM MEL</td><td class="text-center text-gray-300">0503</td><td class="text-center border-x">1</td><td class="text-center">44,20</td><td class="text-center">0.00</td><td></td><td></td><td></td><td class="sale-val">2</td><td></td><td class="sale-val">1</td><td></td><td></td><td></td><td></td><td></td><td></td><td class="text-center bg-gray-100 border-l">3</td><td class="text-center text-[9px]">CURVA C</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col text-gray-400 italic">GANCHO BIZOR M 7X2,5CM NATURAL</td><td class="text-center text-gray-300">0402</td><td class="text-center border-x font-black text-black">12</td><td class="text-center">22,50</td><td class="text-center">0.00</td><td></td><td class="sale-val">2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="text-center bg-gray-100 border-l">2</td><td class="text-center text-[9px]">ESTOQUE ALTO</td></tr>
+
+                        <tr class="ruptura"><td class="sticky-col">GANCHO ZEFON P 3,5X6CM MEL</td><td class="text-center text-red-400">0501</td><td class="text-center border-x">0</td><td class="text-center">32,11</td><td class="text-center">2.00</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="sale-val">2</td><td class="text-center bg-red-100 border-l font-black">2</td><td class="text-center text-[9px]">RUPTURA</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col text-gray-400 italic">GANCHO ZEFON G 7,5X6CM TABACO</td><td class="text-center text-gray-300">0503</td><td class="text-center border-x">6</td><td class="text-center">44,20</td><td class="text-center">0.00</td><td></td><td></td><td></td><td class="sale-val">2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="text-center bg-gray-100 border-l">2</td><td class="text-center text-[9px]">CURVA C</td></tr>
+
+                        <tr class="curva-c"><td class="sticky-col text-gray-400 italic">GANCHO TAORE P 5X2CM NATURAL</td><td class="text-center text-gray-300">0801</td><td class="text-center border-x font-black text-black">7</td><td class="text-center">14,20</td><td class="text-center">0.00</td><td></td><td></td><td></td><td class="sale-val">2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="text-center bg-gray-100 border-l">2</td><td class="text-center text-[9px]">CURVA C</td></tr>
+
+                        <tr class="bg-gray-50 opacity-50"><td class="sticky-col italic">GANCHO BIZOR P 5X2,5CM NATURAL</td><td class="text-center text-gray-300">0401</td><td class="text-center border-x font-black">15</td><td class="text-center">16,82</td><td class="text-center">0.00</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td class="text-center bg-gray-200 border-l">0</td><td class="text-center text-[9px]">INATIVO</td></tr>
+
+                        <tr class="bg-gray-50 opacity-50"><td class="sticky-col italic">PE ORIUS RETO M 8X7CM TABACO</td><td class="text-center text-gray-300">1003</td><td class="text-center border-x font-black">8</td><td class="text-center">30,40</td><td class="text-center">0.00</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td class="text-center bg-gray-200 border-l">0</td><td class="text-center text-[9px]">INATIVO</td></tr>
+
+                        <tr class="bg-gray-50 opacity-50"><td class="sticky-col italic">GANCHO LAOR P 5X3,5X2,5CM NATURAL</td><td class="text-center text-gray-300">0601</td><td class="text-center border-x font-black">5</td><td class="text-center">15,40</td><td class="text-center">0.00</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td class="text-center bg-gray-200 border-l">0</td><td class="text-center text-[9px]">INATIVO</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr class="bg-black text-white">
+                            <td class="p-6 sticky-col bg-black font-black uppercase tracking-tighter" colspan="2">Consolidado Geral de Ativos</td>
+                            <td class="text-center text-2xl font-black">127</td>
+                            <td class="text-center text-[10px] opacity-40">Valuation Ativo</td>
+                            <td class="text-center text-xl font-black text-red-500">6.14</td>
+                            <td class="p-2 opacity-60">9</td><td class="p-2 opacity-60">13</td><td class="p-2 opacity-60">20</td><td class="p-2 opacity-60">19</td><td class="p-2 text-blue-400 font-bold">42</td><td class="p-2 opacity-60">4</td><td class="p-2 opacity-60">24</td><td class="p-2 opacity-60">11</td><td class="p-2 text-blue-400 font-bold text-lg">30</td><td class="p-2 opacity-60 text-lg">21</td><td class="p-2 opacity-60">9</td><td class="p-2 opacity-60 text-lg">19</td>
+                            <td class="text-center text-2xl font-black bg-blue-700">221</td>
+                            <td class="text-center text-[10px] font-black italic">SAÍDAS TOTAIS</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <div class="mt-8 flex justify-between items-center text-[11px] font-bold text-gray-500 uppercase tracking-[0.3em] border-t pt-8">
+            <p>© D.IMPAR • Supply Chain Governance </p>
+            <p>ID: AUDITJAN26</p>
+        </div>
+    </div>
+
+</body>
+</html>
